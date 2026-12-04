@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#20231f" />
+    <title>Your Name | Resume</title>
+    <style>
+      :root {
+        color: #242820;
+        background: #e9e9e1;
+        font: 15px/1.65 "Segoe UI", Arial, sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+
+      body { margin: 0; padding: 38px 18px; }
+
+      main {
+        width: min(760px, 100%);
+        margin: 0 auto;
+        padding: 56px 64px;
+        background: #fff;
+        box-shadow: 0 12px 50px rgb(20 24 18 / 12%);
+      }
+
+      .notice {
+        margin: 0 0 30px;
+        padding: 10px 12px;
+        background: #f0f5e8;
+        color: #4a573c;
+        font-size: 12px;
+      }
+
+      h1 { margin: 0; font-size: 38px; letter-spacing: -0.05em; }
+      .role { margin: 4px 0 12px; color: #64734f; font-size: 17px; }
+      .contact { color: #5f6559; font-size: 12px; }
+      h2 {
+        margin: 28px 0 8px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid #dfe2d9;
+        font-size: 13px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      p { margin: 0; }
+      ul { margin: 7px 0 0; padding-left: 19px; }
+      li { margin: 3px 0; }
+      .placeholder { color: #797d73; font-style: italic; }
+      a { color: inherit; }
+      .back { display: inline-block; margin-bottom: 22px; color: #596746; font-size: 12px; }
+      .print {
+        float: right;
+        border: 0;
+        padding: 9px 13px;
+        background: #242820;
+        color: #fff;
+        font: inherit;
+        font-size: 12px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 580px) {
+        body { padding: 0; }
+        main { padding: 34px 22px; }
+      }
+
+      @media print {
+        :root { background: #fff; }
+        body { padding: 0; }
+        main { width: 100%; padding: 0; box-shadow: none; }
+        .notice, .back, .print { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="/">← Back to portfolio</a>
+      <button class="print" type="button" onclick="window.print()">Print / Save as PDF</button>
+      <p class="notice">Resume starter: replace the example details and bracketed prompts with your own information before sharing.</p>
+      <header>
+        <h1>Your Name</h1>
+        <p class="role">IT Student &amp; Frontend Developer</p>
+        <p class="contact">
+          <a href="mailto:hello@example.com">hello@example.com</a> ·
+          <a href="https://github.com/yourusername">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/yourusername">LinkedIn</a> ·
+          [City, Region]
+        </p>
+      </header>
+
+      <section>
+        <h2>Profile</h2>
+        <p>IT student developing practical skills in frontend development, technical problem solving, and responsive web design. Interested in creating accessible, useful digital experiences and continuing to grow through hands-on projects.</p>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <p>HTML · CSS · JavaScript · React · Git &amp; GitHub · Figma · VS Code · Networking basics · Troubleshooting</p>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+        <p><strong>Campus Connect</strong> — A student resource hub concept for campus announcements, links, and events.</p>
+        <p><strong>Help Desk Tracker</strong> — A responsive ticket board concept for organizing support requests.</p>
+        <p><strong>Personal Portfolio</strong> — A React website for presenting projects, skills, and contact information.</p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <p><strong class="placeholder">[School or institution]</strong></p>
+        <p class="placeholder">[Program or degree] · [Expected graduation date]</p>
+        <p class="placeholder">[Add relevant coursework, honors, or activities]</p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <p class="placeholder">[Add relevant work, volunteer, or leadership experience—or remove this section.]</p>
+      </section>
+    </main>
+  </body>
+</html>
