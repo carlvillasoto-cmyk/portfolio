@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+  import { useEffect, useRef } from 'react'
 import './App.css'
 import heroImage from './assets/profile-photo.jpg'
 import avmarbakeryImage from './assets/avmarbakery.png'
@@ -27,8 +27,6 @@ const projects = [
     number: '01',
     name: 'AVmarbakery',
     type: 'WEB APPLICATION',
-    description:
-      'A student resource hub that brings campus announcements, helpful links, and upcoming events together in one clear dashboard.',
     technologies: ['React', 'CSS', 'JavaScript'],
     repository: 'https://github.com/yourusername/campus-connect',
     demo: 'https://campus-connect-demo.vercel.app',
@@ -39,8 +37,6 @@ const projects = [
     number: '02',
     name: 'Zappier',
     type: 'IT SUPPORT TOOL',
-    description:
-      'A simple, responsive ticket board concept for organizing support requests by status, priority, and issue type.',
     technologies: ['JavaScript', 'HTML', 'CSS'],
     repository: 'https://github.com/yourusername/help-desk-tracker',
     demo: 'https://help-desk-tracker-demo.vercel.app',
@@ -51,8 +47,6 @@ const projects = [
     number: '03',
     name: 'Task Flow',
     type: 'PERSONAL WEBSITE',
-    description:
-      'A personal portfolio built to share my projects, technical interests, and progress as an IT student and developer.',
     technologies: ['React', 'Vite', 'CSS'],
     repository: 'https://github.com/yourusername/portfolio',
     demo: 'https://your-portfolio-demo.vercel.app',
@@ -308,7 +302,6 @@ function App() {
                       <ArrowIcon diagonal />
                     </a>
                   </div>
-                  <p>{project.description}</p>
                   <ul className="technology-list" aria-label="Technologies used">
                     {project.technologies.map((technology) => <li key={technology}>{technology}</li>)}
                   </ul>

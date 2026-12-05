@@ -508,16 +508,9 @@ main.scroll-reveal-ready [data-scroll-reveal].is-visible {
   color: var(--accent);
 }
 
-.project-info > p {
-  min-height: 90px;
-  margin: 12px 0 17px;
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.75;
-}
-
 .technology-list {
   gap: 5px;
+  margin-top: 12px;
 }
 
 .technology-list li {
@@ -669,9 +662,6 @@ main.scroll-reveal-ready [data-scroll-reveal].is-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .project-info > p {
-    min-height: 65px;
-  }
 }
 
 @media (max-width: 600px) {
@@ -779,11 +769,6 @@ main.scroll-reveal-ready [data-scroll-reveal].is-visible {
 
   .project-visual {
     min-height: 200px;
-  }
-
-  .project-info > p {
-    min-height: auto;
-    margin-bottom: 17px;
   }
 
   .contact-section {
